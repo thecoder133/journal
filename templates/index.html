@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+  </head>
+  <body>
+    <h1>Coding Journal</h1>
+    <h3><a href="/create">New Entry</a></h3>
+    {% for entry in entries %}
+    <p>{{ entry.title }}: {{ entry.entry }}</p>
+    <a href="/update/{{ entry.id }}">Edit</a>
+    <form action="/delete/{{ entry.id }}" method="POST">
+      <button>Delete</button> 
+    </form>
+    {% endfor %}
+  </body>
+</html>

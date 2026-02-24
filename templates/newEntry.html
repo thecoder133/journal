@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <link href="{{ url_for('static', filename='css/style.css') }}" rel="stylesheet">
+  </head>
+  <body>
+    <h1>New Entry</h1>
+    <form action="/create" method="POST">
+      Title:<br>
+      <input type="text" name="title"><br>
+      Entry:<br>
+      <textarea name="entry"></textarea><br>
+      <button type="submit">Submit</button>
+    </form>
+    <a href="/">Homepage</a>
+  </body>
+</html>
